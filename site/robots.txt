@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rxnoticias.com/sitemap.xml
+Sitemap: https://rxnoticias.com/sitemap-news.xml

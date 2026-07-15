@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>RX Noticias</title>
+  <link>https://rxnoticias.com/</link>
+  <description>La radiografía de la noticia. Explicamos, no alarmamos.</description>
+  <language>es</language>
+  <item>
+    <title>Tasas de interés, qué son y cómo deciden cuánto pagas por tu crédito</title>
+    <link>https://rxnoticias.com/articulos/tasas-de-interes-como-afectan-tu-credito.html</link>
+    <guid>https://rxnoticias.com/articulos/tasas-de-interes-como-afectan-tu-credito.html</guid>
+    <description>El banco central mueve un número y tu dividendo hipotecario cambia. Te desglosamos el mecanismo completo, sin jerga.</description>
+    <pubDate>Sun, 12 Jul 2026 14:00:00 +0000</pubDate>
+    <category>Economía</category>
+  </item>
+  <item>
+    <title>Cómo verificamos una noticia antes de publicarla</title>
+    <link>https://rxnoticias.com/articulos/como-verificamos-una-noticia.html</link>
+    <guid>https://rxnoticias.com/articulos/como-verificamos-una-noticia.html</guid>
+    <description>Dos fuentes independientes, cero rumores y la opinión siempre señalizada. Así funciona la cocina de RX Noticias.</description>
+    <pubDate>Sat, 11 Jul 2026 14:00:00 +0000</pubDate>
+    <category>Actualidad</category>
+  </item>
+  <item>
+    <title>Qué puede hacer hoy la inteligencia artificial por ti (y qué todavía no)</title>
+    <link>https://rxnoticias.com/articulos/que-puede-hacer-la-ia-por-ti-hoy.html</link>
+    <guid>https://rxnoticias.com/articulos/que-puede-hacer-la-ia-por-ti-hoy.html</guid>
+    <description>Entre el apocalipsis y el paraíso que venden los titulares hay una respuesta más útil. La desglosamos.</description>
+    <pubDate>Fri, 10 Jul 2026 14:00:00 +0000</pubDate>
+    <category>Tecnología</category>
+  </item>
+  <item>
+    <title>La regla del gol de visitante, medio siglo de historia y por qué desapareció</title>
+    <link>https://rxnoticias.com/articulos/regla-del-gol-de-visitante-por-que-desaparecio.html</link>
+    <guid>https://rxnoticias.com/articulos/regla-del-gol-de-visitante-por-que-desaparecio.html</guid>
+    <description>Durante 56 años un empate no valía lo mismo en casa que afuera. Su eliminación cambió cómo se juegan las llaves — y no todos lo celebran.</description>
+    <pubDate>Thu, 09 Jul 2026 14:00:00 +0000</pubDate>
+    <category>Deportes</category>
+  </item>
+  <item>
+    <title>Dormir bien, lo que la ciencia sí sabe (y los mitos que puedes soltar)</title>
+    <link>https://rxnoticias.com/articulos/dormir-bien-lo-que-la-ciencia-si-sabe.html</link>
+    <guid>https://rxnoticias.com/articulos/dormir-bien-lo-que-la-ciencia-si-sabe.html</guid>
+    <description>Ni contar ovejas ni recuperar el fin de semana. Lo que la evidencia dice sobre el sueño cabe en cinco ideas — y ninguna es un milagro.</description>
+    <pubDate>Wed, 08 Jul 2026 14:00:00 +0000</pubDate>
+    <category>Salud</category>
+  </item>
+  <item>
+    <title>Por qué todo el mundo vuelve al vinilo (y no es solo nostalgia)</title>
+    <link>https://rxnoticias.com/articulos/por-que-todo-el-mundo-vuelve-al-vinilo.html</link>
+    <guid>https://rxnoticias.com/articulos/por-que-todo-el-mundo-vuelve-al-vinilo.html</guid>
+    <description>El formato que la industria dio por muerto lleva más de una década creciendo. Las razones dicen mucho sobre cómo consumimos cultura hoy.</description>
+    <pubDate>Tue, 07 Jul 2026 14:00:00 +0000</pubDate>
+    <category>Cultura</category>
+  </item>
+</channel></rss>

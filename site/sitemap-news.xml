@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://rxnoticias.com/articulos/tasas-de-interes-como-afectan-tu-credito.html</loc>
+    <news:news>
+      <news:publication><news:name>RX Noticias</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-07-12T08:00:00-06:00</news:publication_date>
+      <news:title>Tasas de interés, qué son y cómo deciden cuánto pagas por tu crédito</news:title>
+    </news:news>
+  </url>
+</urlset>
